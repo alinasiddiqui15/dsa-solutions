@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0088-merge-sorted-array) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0162-find-peak-element](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -259,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0053-maximum-subarray) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0169-majority-element) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/3759-count-elements-with-at-least-k-greater-values) |
@@ -461,6 +463,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0144-binary-tree-preorder-traversal) |
@@ -475,6 +478,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0144-binary-tree-preorder-traversal) |
@@ -482,4 +486,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0404-sum-of-left-leaves) |
 | [2236-root-equals-sum-of-children](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/2236-root-equals-sum-of-children) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 <!---LeetCode Topics End-->
