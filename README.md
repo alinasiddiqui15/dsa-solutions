@@ -210,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0881-boats-to-save-people) |
 | [0976-largest-perimeter-triangle](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0977-squares-of-a-sorted-array) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1331-rank-transform-of-an-array](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/1331-rank-transform-of-an-array) |
 | [2974-minimum-number-game](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/2974-minimum-number-game) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -430,6 +431,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0463-island-perimeter) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [2596-check-knight-tour-configuration](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/2596-check-knight-tour-configuration) |
 ## Breadth-First Search
 |  |
@@ -470,6 +472,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0404-sum-of-left-leaves) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [2236-root-equals-sum-of-children](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/2236-root-equals-sum-of-children) |
 ## Binary Tree
 |  |
@@ -485,9 +488,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0404-sum-of-left-leaves) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [2236-root-equals-sum-of-children](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/2236-root-equals-sum-of-children) |
 ## Binary Search Tree
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/1305-all-elements-in-two-binary-search-trees) |
 <!---LeetCode Topics End-->
