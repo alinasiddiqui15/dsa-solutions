@@ -1,7 +1,8 @@
 class Solution {
     public List<List<Integer>> levelOrder(TreeNode root) {
         List<List<Integer>> fl = new ArrayList<>();
-        if (root == null) return fl;
+        if(root == null) return fl;
+
         Queue<TreeNode> q = new LinkedList<>();
         q.offer(root);
 
@@ -16,7 +17,7 @@ class Solution {
                 size--;
             }
             fl.add(cl);
-        }  
-        return fl;      
+        } 
+        return fl;       
     }
 }
