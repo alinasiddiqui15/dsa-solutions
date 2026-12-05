@@ -20,10 +20,9 @@ class Solution {
             if(level % 2 != 0) {
                 Collections.reverse(cl);
             }
-
             fl.add(cl);
             level++;
         } 
-        return fl;
+        return fl;       
     }
 }
