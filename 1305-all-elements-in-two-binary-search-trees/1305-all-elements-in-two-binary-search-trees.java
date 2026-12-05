@@ -10,8 +10,8 @@ class Solution {
     }
     public List<Integer> getAllElements(TreeNode root1, TreeNode root2) {
         inOrder(root1);
-        inOrder(root2);
+        inOrder(root2); 
         Collections.sort(li);
-        return li;        
+        return li;       
     }
 }
