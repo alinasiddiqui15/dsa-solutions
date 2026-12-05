@@ -1,17 +1,23 @@
 class Solution {
     List<Integer> li = new ArrayList<>();
-    public int inOrder(TreeNode root) {
+    public void inOrder(TreeNode root) {
         if(root != null) {
             inOrder(root.left);
             li.add(root.val);
             inOrder(root.right);
-        }
-        return li;
+        }        
     }
     public int getMinimumDifference(TreeNode root) {
-        for(int i=0; i<n; i++) {
-            if(li.get() <)
-        }        
-        return inOrder(root);               
+       inOrder(root); 
+
+       int min = Integer.MAX_VALUE;   
+       for(int i=1; i<li.size(); i++) {
+        int diff = li.get(i) - li.get(i-1);
+
+        if(diff < min) {
+            min = diff;
+        }
+       } 
+       return min;          
     }
 }
