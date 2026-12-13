@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0412-fizz-buzz) |
@@ -399,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0022-generate-parentheses) |
 | [0051-n-queens](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0052-n-queens-ii) |
+| [0257-binary-tree-paths](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0257-binary-tree-paths) |
 | [0980-unique-paths-iii](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0980-unique-paths-iii) |
 ## Bracket Sequences
 |  |
@@ -436,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0463-island-perimeter) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0515-find-largest-value-in-each-tree-row) |
@@ -497,6 +500,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0404-sum-of-left-leaves) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0530-minimum-absolute-difference-in-bst) |
@@ -525,6 +529,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0404-sum-of-left-leaves) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0530-minimum-absolute-difference-in-bst) |
