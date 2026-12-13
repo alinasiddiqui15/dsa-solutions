@@ -1,14 +1,14 @@
 class Solution {
     public boolean hasPathSum(TreeNode root, int targetSum) {
         if(root == null) return false;
-
+        //Base case
         if(root.left == null && root.right == null) {
             if(targetSum == root.val) {
                 return true;
             }
         }
         boolean left = hasPathSum(root.left, targetSum - root.val);
-        boolean right = hasPathSum(root.right, targetSum - root.val); 
-        return left || right;    
+        boolean right = hasPathSum(root.right, targetSum - root.val);  
+        return left || right;      
     }
 }
