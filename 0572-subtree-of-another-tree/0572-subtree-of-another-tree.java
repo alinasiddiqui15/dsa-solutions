@@ -1,9 +1,9 @@
 class Solution {
-    public boolean sameTree(TreeNode root, TreeNode subRoot) {
-        if(root == null && subRoot == null) return true;
-        if(root == null || subRoot == null) return false;
-        if(root.val != subRoot.val) return false;
-        return sameTree(root.left, subRoot.left) && sameTree(root.right, subRoot.right);
+    public boolean sameTree(TreeNode p, TreeNode q) {
+        if(p == null && q == null) return true;
+        if(p == null || q == null) return false;
+        if(p.val != q.val) return false;
+        return sameTree(p.left, q.left) && sameTree(p.right, q.right);
     }
     public boolean isSubtree(TreeNode root, TreeNode subRoot) {
         if(subRoot == null) return true;
