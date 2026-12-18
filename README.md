@@ -428,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0098-validate-binary-search-tree) |
+| [0099-recover-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0104-maximum-depth-of-binary-tree) |
@@ -453,7 +454,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1382-balance-a-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/1382-balance-a-binary-search-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2596-check-knight-tour-configuration](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/2596-check-knight-tour-configuration) |
-| [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/3997-count-dominant-nodes-in-a-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -492,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0098-validate-binary-search-tree) |
+| [0099-recover-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0102-binary-tree-level-order-traversal) |
@@ -519,12 +520,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1382-balance-a-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/1382-balance-a-binary-search-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/2236-root-equals-sum-of-children) |
-| [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/3997-count-dominant-nodes-in-a-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0098-validate-binary-search-tree) |
+| [0099-recover-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0102-binary-tree-level-order-traversal) |
@@ -552,11 +553,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1382-balance-a-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/1382-balance-a-binary-search-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/2236-root-equals-sum-of-children) |
-| [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/3997-count-dominant-nodes-in-a-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0098-validate-binary-search-tree) |
+| [0099-recover-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0099-recover-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/0530-minimum-absolute-difference-in-bst) |
