@@ -1,21 +1,23 @@
 class Solution {
-    public void inorder(TreeNode node, List<Integer> li) {
-        if (node == null) return;
-        inorder(node.left, li);
-        li.add(node.val);
-        inorder(node.right, li);
+    public void inorder(TreeNode root, List<Integer> li) {
+        if(root == null) return;
+        inorder(root.left, li);
+        li.add(root.val);
+        inorder(root.right, li);
     }
-    public TreeNode build(List<Integer> li, int l, int h) {
-        if (l > h) return null;
-        int mid = l + (h - l) / 2;
-        TreeNode node = new TreeNode(li.get(mid));
-        node.left  = build(li, l, mid - 1);
-        node.right = build(li, mid + 1, h);
-        return node;
+    public TreeNode createBST(List<Integer> li, int low, int high) {
+        if(low > high) return null;
+
+        int mid = low + (high - low) / 2;
+        TreeNode root = new TreeNode(li.get(mid));
+        root.left = createBST(li, low, mid-1);
+        root.right = createBST(li, mid+1, high);
+
+        return root;
     }
     public TreeNode balanceBST(TreeNode root) {
         List<Integer> li = new ArrayList<>();
-        inorder(root, li);
-        return build(li, 0, li.size() - 1);
+        inorder(root, li);  
+        return createBST(li, 0, li.size()-1);      
     }
 }
