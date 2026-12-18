@@ -453,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1382-balance-a-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/1382-balance-a-binary-search-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2596-check-knight-tour-configuration](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/2596-check-knight-tour-configuration) |
+| [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/3997-count-dominant-nodes-in-a-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -518,6 +519,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1382-balance-a-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/1382-balance-a-binary-search-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/2236-root-equals-sum-of-children) |
+| [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/3997-count-dominant-nodes-in-a-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -550,6 +552,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1382-balance-a-binary-search-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/1382-balance-a-binary-search-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/2236-root-equals-sum-of-children) |
+| [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/alinasiddiqui15/dsa-soltuions/tree/master/3997-count-dominant-nodes-in-a-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
