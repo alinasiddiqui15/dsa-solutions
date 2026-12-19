@@ -6,13 +6,13 @@ class Solution {
         for(int[] arr : trust) {
             outDeg[arr[0]]++;
             inDeg[arr[1]]++;
-        }
+        }  
 
         for(int i=1; i<=n; i++) {
-            if(inDeg[i] == n -1 && outDeg[i] == 0) {
+            if(inDeg[i] == n-1 && outDeg[i] == 0) {
                 return i;
             }
-        }
-    return -1;    
+        } 
+        return -1;     
     }
 }
